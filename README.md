@@ -4,3 +4,7 @@ To release a new version, bump VERSION in app.js and CACHE in sw.js, commit to m
 
 ## v2.0.1
 Equal-size accent swatches, native iOS date/time field sizing, December 2026 early-start support (2027 remains the main tracking year), and a full-bleed high-resolution app icon. Existing local storage and encryption unchanged.
+
+## Next update — pending (not implemented)
+- Habit recurrence: rename “Every N days” to “Every X days” / “Repeat every [number] days”; display the actual interval (e.g. Every 2 days) on habit cards and details instead of the generic label.
+- Specific weekdays: show the selected days on habit cards and details using SUN, MON, TUE, WED, THU, FRI, SAT abbreviations (e.g. MON, THU), instead of “Specific weekdays”. Keep interval-based recurrence separate because it can shift weekdays each week.
