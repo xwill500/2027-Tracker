@@ -8,3 +8,4 @@ Equal-size accent swatches, native iOS date/time field sizing, December 2026 ear
 ## Next update — pending (not implemented)
 - Habit recurrence: rename “Every N days” to “Every X days” / “Repeat every [number] days”; display the actual interval (e.g. Every 2 days) on habit cards and details instead of the generic label.
 - Specific weekdays: show the selected days on habit cards and details using SUN, MON, TUE, WED, THU, FRI, SAT abbreviations (e.g. MON, THU), instead of “Specific weekdays”. Keep interval-based recurrence separate because it can shift weekdays each week.
+- Bottom navigation: increase the maximum from five to six total tabs, retaining Home and Profile as mandatory and allowing up to four optional tabs. Ensure a six-tab layout fits on iPhone without truncation or overflow.
