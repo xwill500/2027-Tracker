@@ -10,3 +10,6 @@
 input[type=date],input[type=time],input[type=datetime-local]{display:block;min-width:0;max-width:100%;width:100%;-webkit-appearance:none;appearance:none;height:48px;text-align:left}
 input[type=date]::-webkit-date-and-time-value,input[type=time]::-webkit-date-and-time-value{text-align:left;min-height:1.2em}
 input[type=date]::-webkit-datetime-edit,input[type=time]::-webkit-datetime-edit{min-width:0;padding:0}
+
+/* Six equally spaced tabs; keep labels within their columns on small phones. */
+nav.six-tabs button{padding-inline:1px;white-space:nowrap;font-size:clamp(10px,2.75vw,.67rem)}
